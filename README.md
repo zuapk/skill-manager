@@ -2,7 +2,7 @@
 
 Лёгкий портативный менеджер AI-скиллов (`SKILL.md`) для Windows на **C++20**, **Dear ImGui** и **DirectX 11** в тёмной теме **Material You**.
 
-[![Build & Test (Windows)](https://github.com/zuapk/skill-manager/actions/workflows/build.yml/badge.svg)](https://github.com/zuapk/skill-manager/actions/workflows/build.yml)
+[![Release](https://img.shields.io/github/v/release/zuapk/skill-manager?label=release&color=A8C7FA)](https://github.com/zuapk/skill-manager/releases/latest)
 ![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=flat)
 ![Standard](https://img.shields.io/badge/C%2B%2B-20-blue?style=flat)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat)
@@ -67,7 +67,6 @@ make test
 ├── third_party/
 │   ├── imgui/              # Dear ImGui v1.91.8 (Win32 + DX11)
 │   └── miniz/              # miniz v3.0.2
-├── .github/workflows/      # CI-сборка и тесты на Windows
 └── Makefile
 ```
 
