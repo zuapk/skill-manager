@@ -1,0 +1,10 @@
+build/
+*.exe
+*.o
+*.obj
+*.res
+*.ini
+.vscode/
+.vs/
+.DS_Store
+Thumbs.db
